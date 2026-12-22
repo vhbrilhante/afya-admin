@@ -5,7 +5,6 @@
 | | |
 |---|---|
 | **Aluno(a)** | Victor Hugo Brilhante Bezerra dos Santos |
-| **Matrícula** | 2631982 |
 | **Faculdade** | Afya São Lucas |
 | **Curso** | Ciências da Computação |
 | **Disciplina** | Programação para sistemas web |
